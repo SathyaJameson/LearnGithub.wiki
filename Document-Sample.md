@@ -1,6 +1,12 @@
+# Table of Contents
+1. [Main Title](#Main-Title) 
+2. [Subtitle 1](#Subtitle-1)
+3. [Subtitle 2](#Subtitle-3)
+
 # Main Title
 
-## Subtitle
+## Subtitle 1
+## Subtitle 2
 
 This is my sample documentation
 
